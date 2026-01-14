@@ -7,7 +7,7 @@ public class GenericsTasks
     /// Если коллекция пустая, возвращает default значение типа.
     /// В каждом задании используйте async/await.
     /// </summary>
-    public T GetFirstElement<T>(IEnumerable<T> collection)
+    public T? GetFirstElement<T>(IEnumerable<T> collection)
     {
         if (collection.Any())
         {
