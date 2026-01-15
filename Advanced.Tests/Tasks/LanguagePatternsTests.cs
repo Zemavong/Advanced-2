@@ -7,7 +7,6 @@ namespace Advanced.Tests.LanguagePatterns
     {
         private readonly LanguagePatternsTasks _tasks;
 
-        // Инициализация экземпляра перед каждым тестом
         public LanguagePatternsTests() =>
             _tasks = new LanguagePatternsTasks();
 
@@ -124,10 +123,8 @@ namespace Advanced.Tests.LanguagePatterns
                 };
             }
 
-            // Acting
             var result = _tasks.GetProductStatus(product);
 
-            // Asserting
             Assert.Equal(expectedResult, result);
         }
     }
